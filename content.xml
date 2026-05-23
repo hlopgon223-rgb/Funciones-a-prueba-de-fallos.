@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260523234824M1KM73</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026052323482426BMAG</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Funciones a prueba de fallos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Herminio Manuel López González</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SdA &quot;Funciones a prueba de fallos&quot; elaborada para el curso de Competencia Digital Docente Nivel B2.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779572465153</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>999fd0ca-cf38-4a20-ac6e-d1e049a4e5e8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio: Funciones a prueba de fallos</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio: Funciones a prueba de fallos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio: Funciones a prueba de fallos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio: Funciones a prueba de fallos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>999fd0ca-cf38-4a20-ac6e-d1e049a4e5e8</odePageId>
+      <odeBlockId>block-1779550942437-kzwdyhva7</odeBlockId>
+      <blockName>¡Bienvenidos y bienvenidas al reto matemático!</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>999fd0ca-cf38-4a20-ac6e-d1e049a4e5e8</odePageId>
+          <odeBlockId>block-1779550942437-kzwdyhva7</odeBlockId>
+          <odeIdeviceId>idevice-1779550942423-q5g4dwrow</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Qué pasaría si hoy se apagan todas las pantallas del mundo? ¿Dejarían de existir las matemáticas? ¡Por supuesto que no! En esta Situación de Aprendizaje (SdA) vamos a aprender a representar y analizar gráficas de funciones (parábolas). Usaremos tecnología puntera como calculadoras gráficas interactivas, pero también aprenderemos a ser <strong>resilientes digitales</strong>: crearemos un "Plan B" en papel para que ningún fallo técnico nos detenga.</p>
+<p>Nivel: 4º de ESO - Matemáticas.</p>
+<p>¡Navega por el menú de la izquierda para descubrir tu misión!</p>
+<p><img src="{{context_path}}/content/resources/openclipart-vectors-parabola-148973.svg" title="Imagen de OpenClipart-Vectors en Pixabay bajo licencia CC" width="342" height="389" alt="Imagen de OpenClipart-Vectors en Pixabay bajo licencia CC" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779550942423-q5g4dwrow","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Qué pasaría si hoy se apagan todas las pantallas del mundo? ¿Dejarían de existir las matemáticas? ¡Por supuesto que no! En esta Situación de Aprendizaje (SdA) vamos a aprender a representar y analizar gráficas de funciones (parábolas). Usaremos tecnología puntera como calculadoras gráficas interactivas, pero también aprenderemos a ser <strong>resilientes digitales</strong>: crearemos un \"Plan B\" en papel para que ningún fallo técnico nos detenga.</p>\n<p>Nivel: 4º de ESO - Matemáticas.</p>\n<p>¡Navega por el menú de la izquierda para descubrir tu misión!</p>\n<p><img src=\"{{context_path}}/content/resources/openclipart-vectors-parabola-148973.svg\" title=\"Imagen de OpenClipart-Vectors en Pixabay bajo licencia CC\" width=\"342\" height=\"389\" alt=\"Imagen de OpenClipart-Vectors en Pixabay bajo licencia CC\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779550525594-du9ad9kqr</odePageId>
+  <odeParentPageId>999fd0ca-cf38-4a20-ac6e-d1e049a4e5e8</odeParentPageId>
+  <pageName>1. Tu Misión y Recursos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Tu Misión y Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Tu Misión y Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Tu Misión y Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779550525594-du9ad9kqr</odePageId>
+      <odeBlockId>block-1779551989076-mtgnecujg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779550525594-du9ad9kqr</odePageId>
+          <odeBlockId>block-1779551989076-mtgnecujg</odeBlockId>
+          <odeIdeviceId>idevice-1779551989067-c133mludc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Nuestra Hoja de Ruta (Línea Temporal) </strong></p>
+<p>Aquí tienes los pasos que seguiremos en las próximas sesiones. Dale un vistazo para saber qué haremos cada día y con quién trabajarás: </p>
+<p><a href="https://canva.link/q9by8179hbikiee" title="">https://canva.link/q9by8179hbikiee</a></p>
+<p><strong>Tu Mochila Digital (Recursos) </strong></p>
+<p>En este muro encontrarás los simuladores matemáticos (GeoGebra/Desmos), tutoriales de ayuda y recursos para nuestro Plan B analógico.</p>
+<p><a href="https://padlet.com/hlopgon223/funciones-a-prueba-de-fallos-vcs7wo131al7dnlt" title="">https://herminio-manuel-lopez-gonzalez.symbaloo.com/</a></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779551989067-c133mludc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Nuestra Hoja de Ruta (Línea Temporal) </strong></p>\n<p>Aquí tienes los pasos que seguiremos en las próximas sesiones. Dale un vistazo para saber qué haremos cada día y con quién trabajarás: </p>\n<p><a href=\"https://canva.link/q9by8179hbikiee\" title=\"\">https://canva.link/q9by8179hbikiee</a></p>\n<p><strong>Tu Mochila Digital (Recursos) </strong></p>\n<p>En este muro encontrarás los simuladores matemáticos (GeoGebra/Desmos), tutoriales de ayuda y recursos para nuestro Plan B analógico.</p>\n<p><a href=\"https://padlet.com/hlopgon223/funciones-a-prueba-de-fallos-vcs7wo131al7dnlt\" title=\"\">https://herminio-manuel-lopez-gonzalez.symbaloo.com/</a></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779550863772-8smzn1qqi</odePageId>
+  <odeParentPageId>999fd0ca-cf38-4a20-ac6e-d1e049a4e5e8</odeParentPageId>
+  <pageName>2. El Reto Final y Seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. El Reto Final y Seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779550863772-8smzn1qqi</odePageId>
+      <odeBlockId>block-1779552896142-jvlu1hiyj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779550863772-8smzn1qqi</odePageId>
+          <odeBlockId>block-1779552896142-jvlu1hiyj</odeBlockId>
+          <odeIdeviceId>idevice-1779552896136-e0ibzukrj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>El Producto Final: Portfolio Dual </strong></p>
+<p>Vuestro objetivo final será trabajar en grupos de 4 para crear un <strong>Portfolio Dual de Funciones.</strong></p>
+<ol>
+<li><strong>Parte Digital: </strong>Usaréis la herramienta Genially para crear una presentación interactiva con las gráficas que hemos trabajado en clase.</li>
+<li><strong>Parte Analógica (El Plan B):</strong> Deberéis incluir cálculos a mano y plantillas en papel. El día de la exposición... ¡quizá haya un "apagón" sorpresa y tengáis que usar este material!</li>
+</ol>
+<p><strong>Ciber-Matemáticos: Tu Identidad Segura </strong></p>
+<p>Antes de empezar a crear vuestro Genially, es vital que conozcáis vuestros derechos digitales y cómo proteger vuestros datos. Leed atentamente esta infografía:</p>
+<p><iframe width="1024" height="768" src="{{context_path}}/content/resources/Tarea 2.3 infografía.pdf"></iframe></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779552896136-e0ibzukrj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>El Producto Final: Portfolio Dual </strong></p>\n<p>Vuestro objetivo final será trabajar en grupos de 4 para crear un <strong>Portfolio Dual de Funciones.</strong></p>\n<ol>\n<li><strong>Parte Digital: </strong>Usaréis la herramienta Genially para crear una presentación interactiva con las gráficas que hemos trabajado en clase.</li>\n<li><strong>Parte Analógica (El Plan B):</strong> Deberéis incluir cálculos a mano y plantillas en papel. El día de la exposición... ¡quizá haya un \"apagón\" sorpresa y tengáis que usar este material!</li>\n</ol>\n<p><strong>Ciber-Matemáticos: Tu Identidad Segura </strong></p>\n<p>Antes de empezar a crear vuestro Genially, es vital que conozcáis vuestros derechos digitales y cómo proteger vuestros datos. Leed atentamente esta infografía:</p>\n<p><iframe width=\"1024\" height=\"768\" src=\"{{context_path}}/content/resources/Tarea 2.3 infografía.pdf\"></iframe></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779550884013-rxt6ut0o8</odePageId>
+  <odeParentPageId>999fd0ca-cf38-4a20-ac6e-d1e049a4e5e8</odeParentPageId>
+  <pageName>3. ¿Cómo te vamos a evaluar?</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. ¿Cómo te vamos a evaluar?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779550884013-rxt6ut0o8</odePageId>
+      <odeBlockId>block-1779553536049-as3q8xv66</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779550884013-rxt6ut0o8</odePageId>
+          <odeBlockId>block-1779553536049-as3q8xv66</odeBlockId>
+          <odeIdeviceId>idevice-1779553536047-czzn9hku7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante este proyecto, la evaluación será continua. No solo evaluaremos el resultado final, sino también cómo trabajáis en equipo y cómo superáis los problemas técnicos.</p>
+<ol>
+<li><strong>Rúbrica del Portfolio:</strong> Usaremos esta rúbrica para evaluar vuestro producto final (tanto la parte digital como el Plan B analógico).</li>
+</ol>
+<p><iframe width="1024" height="768" src="{{context_path}}/content/resources/Tarea 8.1_ de Evaluación de Proyecto Educativo (1).pdf"></iframe></p>
+<ol>
+<li title=""><strong>Cuestionario Formativo: </strong>Antes de entregar el proyecto, realizaréis este cuestionario. ¡Tranquilos! Si falláis, el propio cuestionario os dará pistas para mejorar. <a href="https://docs.google.com/forms/d/e/1FAIpQLSensvm5BDVBfoiB0kfCWndxp8azmpABkrQMTTxIBTPv_KxgUQ/viewform?usp=publish-editor">Enlace a Cuestionario</a></li>
+<li><strong>Diana de Autoevaluación: </strong>Al terminar, cada uno evaluará su propio esfuerzo en el equipo.</li>
+</ol>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779553536047-czzn9hku7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante este proyecto, la evaluación será continua. No solo evaluaremos el resultado final, sino también cómo trabajáis en equipo y cómo superáis los problemas técnicos.</p>\n<ol>\n<li><strong>Rúbrica del Portfolio:</strong> Usaremos esta rúbrica para evaluar vuestro producto final (tanto la parte digital como el Plan B analógico).</li>\n</ol>\n<p><iframe width=\"1024\" height=\"768\" src=\"{{context_path}}/content/resources/Tarea 8.1_ de Evaluación de Proyecto Educativo (1).pdf\"></iframe></p>\n<ol>\n<li title=\"\"><strong>Cuestionario Formativo: </strong>Antes de entregar el proyecto, realizaréis este cuestionario. ¡Tranquilos! Si falláis, el propio cuestionario os dará pistas para mejorar. <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSensvm5BDVBfoiB0kfCWndxp8azmpABkrQMTTxIBTPv_KxgUQ/viewform?usp=publish-editor\">Enlace a Cuestionario</a></li>\n<li><strong>Diana de Autoevaluación: </strong>Al terminar, cada uno evaluará su propio esfuerzo en el equipo.</li>\n</ol>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779550913589-htj6fsqe9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica (Para docentes)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica (Para docentes)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779550913589-htj6fsqe9</odePageId>
+      <odeBlockId>block-1779554286104-y5kriv5iv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779550913589-htj6fsqe9</odePageId>
+          <odeBlockId>block-1779554286104-y5kriv5iv</odeBlockId>
+          <odeIdeviceId>idevice-1779554286099-cq9qjzk2v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Justificación Curricular </strong></p>
+<p>Esta sección está dedicada al profesorado que desee replicar esta SdA. A continuación, se adjunta la matriz que relaciona las tareas planteadas con los Criterios de Evaluación y saberes básicos de Matemáticas de 4º de ESO (LOMLOE). </p>
+<p><iframe width="1024" height="768" src="{{context_path}}/content/resources/6.1. Asociamos tareas a Criterios de evaluación.pdf"></iframe></p>
+<p><strong>Entorno Personal de Aprendizaje (PLE Docente) </strong></p>
+<p>Comparto también mi tablero de curación de contenidos con las herramientas que utilizo para la gestión del aula, evaluación y creación de recursos:</p>
+<p><a href="https://herminio-manuel-lopez-gonzalez.symbaloo.com/" title="">https://herminio-manuel-lopez-gonzalez.symbaloo.com/</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779554286099-cq9qjzk2v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Justificación Curricular </strong></p>\n<p>Esta sección está dedicada al profesorado que desee replicar esta SdA. A continuación, se adjunta la matriz que relaciona las tareas planteadas con los Criterios de Evaluación y saberes básicos de Matemáticas de 4º de ESO (LOMLOE). </p>\n<p><iframe width=\"1024\" height=\"768\" src=\"{{context_path}}/content/resources/6.1. Asociamos tareas a Criterios de evaluación.pdf\"></iframe></p>\n<p><strong>Entorno Personal de Aprendizaje (PLE Docente) </strong></p>\n<p>Comparto también mi tablero de curación de contenidos con las herramientas que utilizo para la gestión del aula, evaluación y creación de recursos:</p>\n<p><a href=\"https://herminio-manuel-lopez-gonzalez.symbaloo.com/\" title=\"\">https://herminio-manuel-lopez-gonzalez.symbaloo.com/</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779550922851-krmmknr4y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779550922851-krmmknr4y</odePageId>
+      <odeBlockId>block-1779555139616-0xpm66o1z</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779550922851-krmmknr4y</odePageId>
+          <odeBlockId>block-1779555139616-0xpm66o1z</odeBlockId>
+          <odeIdeviceId>idevice-1779555139614-mutc5dtyw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Herminio Manuel López González</p>
+<p>Descripción: SdA "Funciones a prueba de fallos" elaborada para el curso de Competencia Digital Docente Nivel B2.</p>
+<p>Licencia: Este recurso está bajo una licencia Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779555139614-mutc5dtyw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Herminio Manuel López González</p>\n<p>Descripción: SdA \"Funciones a prueba de fallos\" elaborada para el curso de Competencia Digital Docente Nivel B2.</p>\n<p>Licencia: Este recurso está bajo una licencia Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779550922851-krmmknr4y</odePageId>
+      <odeBlockId>block-1779572490358-ssi8l7w51</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779550922851-krmmknr4y</odePageId>
+          <odeBlockId>block-1779572490358-ssi8l7w51</odeBlockId>
+          <odeIdeviceId>idevice-1779572490349-n7nukk9x6</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Funciones a prueba de fallos</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">SdA "Funciones a prueba de fallos" elaborada para el curso de Competencia Digital Docente Nivel B2.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Herminio Manuel López González</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
